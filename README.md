@@ -1,25 +1,27 @@
 # Python Exercises
 
-My daily Python practice log: one lesson at a time, from the basics to small automation scripts and apps.
+My daily Python practice log: one lesson at a time, learned side by side with my C++ track.
 
 ## Progress
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 0 / 14 | 2 | 01 · Setup & Basics | 🔥 1 day |
+| 3 / 14 | 4 | 04 · Loops | 🔥 2 days |
 
 ## Exercises
 
 | # | Date | Module | Exercise | File |
 |---|---|---|---|---|
-| 1 | 30 Nov 2026 | 01 · Basics | Hello World, input & f-string | [01-hello.py](01-basics/01-hello.py) |
-| 2 | 30 Nov 2026 | 01 · Basics | Favourite game | [02-favourite-game.py](01-basics/02-favourite-game.py) |
+| 1 | 30 Nov 2026 | 01 · Basics | Hello World | [01-hello.py](01-basics/01-hello.py) |
+| 2 | 30 Nov 2026 | 01 · Basics | Favourite game (input / print) | [02-favourite-game.py](01-basics/02-favourite-game.py) |
+| 3 | 02 Dec 2026 | 02 · Variables | Student info: credit progress | [01_student_info.py](02-variables/01_student_info.py) |
+| 4 | 02 Dec 2026 | 03 · Conditions | Grade checker (marks → grade) | [01_grade_checker.py](03-conditions/01_grade_checker.py) |
 
 ## Roadmap
 
-- [ ] 01 · Setup and basics
-- [ ] 02 · Variables and types
-- [ ] 03 · Conditions
+- [x] 01 · Setup and basics
+- [x] 02 · Variables and types
+- [x] 03 · Conditions (if / elif / else)
 - [ ] 04 · Loops
 - [ ] 05 · Functions
 - [ ] 06 · Lists and tuples
@@ -35,5 +37,5 @@ My daily Python practice log: one lesson at a time, from the basics to small aut
 ## How to run
 
 ```bash
-python 01-basics/02-favourite-game.py     # Windows: py 01-basics\02-favourite-game.py
+python 03-conditions/01_grade_checker.py
 ```
